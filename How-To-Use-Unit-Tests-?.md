@@ -1,6 +1,6 @@
 ### You want to contribute But don't know how to Unit-test, Just follow this guide.
 
-> we use small example for this instructions
+> used example commands for better explanation 
 
 #### 1. First you need to clone this repository. ( or may be if you already done this step, then ignore this step)
 
